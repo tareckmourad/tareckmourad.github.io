@@ -3,6 +3,8 @@ image: images/illustrations/n8n-workflow-automatisation.jpg
 title: "Mettre à jour une instance n8n auto-hébergée de la version 2 à la version 3"
 description: "Mise à jour majeure d’une instance n8n sous Docker : analyse des avis de sécurité, sauvegarde, migration en deux temps et analyse automatisée des workflows."
 date: 2026-12-26
+weight: 2
+categories: ["Automatisation et IA"]
 ---
 
 ## Contexte
