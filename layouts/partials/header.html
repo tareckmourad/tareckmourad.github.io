@@ -1,0 +1,8 @@
+<div class="bandeau">Site personnel à but pédagogique. Aucune prestation commerciale n’est proposée.</div>
+<header class="site-header wrap">
+  <a class="logo" href="{{ "/" | relURL }}">Tareck Mourad</a>
+  <nav aria-label="Menu principal"><ul>
+  {{ $cur := . }}{{ range site.Menus.main }}
+    <li><a href="{{ .URL }}"{{ if or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+  {{ end }}</ul></nav>
+</header>

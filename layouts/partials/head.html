@@ -1,0 +1,24 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $title := cond .IsHome (printf "%s | Administrateur systèmes et réseaux" site.Title) (printf "%s | %s" .Title site.Title) }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . | plainify | truncate 155 }}{{ else }}{{ site.Params.description }}{{ end }}{{ end }}">
+<meta name="author" content="Tareck Mourad">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta name="color-scheme" content="light dark">
+{{ $css := resources.Get "css/style.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
+<script type="application/ld+json">
+{{- $person := dict "@type" "Person" "name" "Tareck Mourad" "url" site.BaseURL "jobTitle" "Administrateur systèmes et réseaux" "sameAs" (slice site.Params.linkedin site.Params.github) -}}
+{{- if and .IsPage (eq .Section "tutoriels") -}}
+{{- dict "@context" "https://schema.org" "@type" "TechArticle" "headline" .Title "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" $person "inLanguage" "fr-FR" "mainEntityOfPage" .Permalink | jsonify | safeJS -}}
+{{- else if .IsHome -}}
+{{- dict "@context" "https://schema.org" "@graph" (slice (dict "@type" "WebSite" "name" site.Title "url" site.BaseURL "inLanguage" "fr-FR") $person) | jsonify | safeJS -}}
+{{- else -}}
+{{- dict "@context" "https://schema.org" "@type" "WebPage" "name" .Title "url" .Permalink "author" $person | jsonify | safeJS -}}
+{{- end -}}
+</script>

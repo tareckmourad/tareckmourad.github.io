@@ -1,0 +1,3 @@
+<article class="card"><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+<p>{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}</p>
+{{ if eq .Section "tutoriels" }}<p class="meta">{{ .Date.Format "02/01/2006" }}{{ with .Params.categories }} · {{ delimit . ", " }}{{ end }}</p>{{ end }}</article>

@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="article">
+<h1>{{ .Title }}</h1>
+{{ if eq .Section "tutoriels" }}{{ partial "meta.html" . }}{{ end }}
+{{ with .Params.reponse }}<div class="reponse"><strong>En bref.</strong> {{ . | markdownify }}</div>{{ end }}
+{{ if gt (len .TableOfContents) 40 }}{{ if .Params.toc }}<details class="toc"><summary>Sommaire</summary>{{ .TableOfContents }}</details>{{ end }}{{ end }}
+{{ .Content }}
+</article>
+{{ end }}

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="hero">
+<h1>Systèmes, réseaux et automatisation : tutoriels et retours d’expérience</h1>
+{{ .Content }}
+<p class="actions"><a class="btn" href="{{ "tutoriels/" | relURL }}">Lire les tutoriels</a> <a class="btn btn-2" href="{{ "projets/" | relURL }}">Voir mes projets</a></p>
+</section>
+<section><h2>Derniers tutoriels</h2><div class="grid">{{ range first 3 (where site.RegularPages "Section" "tutoriels") }}{{ partial "card.html" . }}{{ end }}</div></section>
+<section><h2>Projets choisis</h2><div class="grid">{{ range first 3 (where site.RegularPages "Section" "projets") }}{{ partial "card.html" . }}{{ end }}</div></section>
+<section><h2>Compétences</h2><p>Systèmes Windows et Linux, virtualisation, réseau, sécurité, sauvegarde, automatisation et IA. <a href="{{ "competences/" | relURL }}">Voir le détail</a>.</p></section>
+<section><h2>À propos</h2><p>Je travaille dans l’informatique depuis 15 ans, de la réparation de matériel à l’administration de systèmes et de réseaux. <a href="{{ "a-propos/" | relURL }}">En savoir plus</a>.</p></section>
+{{ end }}

@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ if eq .Section "tutoriels" }}<p class="cats">Catégories : {{ range site.Taxonomies.categories }}<a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> {{ end }}</p>{{ end }}
+<div class="grid">{{ range .Pages }}{{ partial "card.html" . }}{{ end }}</div>
+{{ end }}
