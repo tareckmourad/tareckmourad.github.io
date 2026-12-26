@@ -1,8 +1,8 @@
 ---
-title: "Sur le terrain : atelier, serveurs et réseau"
-description: "Photos de Tareck Mourad sur le terrain : salles de brassage, baies réseau, serveurs, microsoudure et réparation de matériel."
+title: "Sur le terrain : salles serveurs et réseau"
+description: "Photos de Tareck Mourad sur le terrain : salle de brassage, baie réseau, serveur rack et déploiement de postes Windows."
 layout: terrain
-image: images/terrain/microsoudure-technicien-microscope-trinoculaire.jpg
+image: images/terrain/infra-salle-brassage-telecoms.jpg
 weight: 1
 ---
-Quelques photos prises pendant mes interventions sur le matériel et l’infrastructure : du câblage d’une salle de brassage à la microsoudure d’une carte mère.
+Quelques photos prises pendant mes interventions sur l’infrastructure : câblage d’une salle de brassage, mise en service d’une baie réseau, maintenance d’un serveur rack et déploiement de postes.

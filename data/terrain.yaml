@@ -1,18 +1,4 @@
 - {f: infra-salle-brassage-telecoms.jpg, t: "Salle de brassage et câblage télécom", g: "Infrastructure et réseau"}
-- {f: infra-serveur-rack-dual-xeon.jpg, t: "Serveur rack bi-processeur Xeon", g: "Infrastructure et réseau"}
-- {f: microsoudure-technicien-microscope-trinoculaire.jpg, t: "Microsoudure au microscope trinoculaire", g: "Microsoudure et électronique"}
-- {f: macbook-pro-changement-ecran-demontage.jpg, t: "Démontage d’un MacBook Pro pour remplacement d’écran", g: "Ordinateurs et Mac"}
 - {f: infra-reseau-configuration-baie-reseau.jpg, t: "Configuration d’une baie réseau", g: "Infrastructure et réseau"}
-- {f: microsoudure-puce-bga-carte-mere-apple.jpg, t: "Puce BGA sur carte mère Apple", g: "Microsoudure et électronique"}
-- {f: infra-deploiement-masse-postes-travail.jpg, t: "Déploiement en masse de postes de travail", g: "Infrastructure et réseau"}
-- {f: microsoudure-diagnostic-approfondi-nintendo-switch.jpg, t: "Diagnostic approfondi d’une Nintendo Switch", g: "Smartphones et consoles"}
-- {f: microsoudure-nintendo-switch-reparee.jpg, t: "Nintendo Switch remise en service", g: "Smartphones et consoles"}
-- {f: macbook-upgrade-batterie-ssd-internals.jpg, t: "MacBook Pro : batterie et SSD", g: "Ordinateurs et Mac"}
-- {f: pc-nettoyage-pate-thermique-ventirad-msi.jpg, t: "Nettoyage et pâte thermique d’un PC fixe", g: "Ordinateurs et Mac"}
-- {f: reparation-charniere-pc-portable.jpg, t: "Réparation de charnière de PC portable", g: "Ordinateurs et Mac"}
-- {f: atelier-reparation-diagnostic-multi.jpg, t: "Poste de diagnostic multi-machines", g: "Ordinateurs et Mac"}
-- {f: telephone-demontage-complet-samsung.jpg, t: "Démontage complet d’un smartphone Samsung", g: "Smartphones et consoles"}
-- {f: telephone-remplacement-ecran-smartphone.jpg, t: "Remplacement d’écran de smartphone", g: "Smartphones et consoles"}
-- {f: appareil-photo-reparation-reflex-canon.jpg, t: "Démontage d’un reflex Canon", g: "Appareils photo"}
-- {f: appareil-photo-changement-lecteur-carte-sd.jpg, t: "Changement du lecteur de carte d’un appareil photo", g: "Appareils photo"}
-- {f: microsoudure-reparation-hdmi-ps4-ps5.jpg, t: "Connecteur HDMI de console après remplacement", g: "Smartphones et consoles"}
+- {f: infra-serveur-rack-dual-xeon.jpg, t: "Serveur rack bi-processeur Xeon", g: "Infrastructure et réseau"}
+- {f: infra-deploiement-masse-postes-travail.jpg, t: "Déploiement de postes Windows par le réseau", g: "Infrastructure et réseau"}

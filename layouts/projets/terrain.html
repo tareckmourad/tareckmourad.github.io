@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="page-head"><div class="wrap"><p class="eyebrow">Projets et labs</p><h1>{{ .Title }}</h1><div class="lead">{{ .Content }}</div></div></section>
 <div class="wrap block">
-{{ range $g := slice "Infrastructure et réseau" "Microsoudure et électronique" "Ordinateurs et Mac" "Smartphones et consoles" "Appareils photo" }}
+{{ range $g := slice "Infrastructure et réseau" }}
 {{ $items := where hugo.Data.terrain "g" $g }}{{ if $items }}<h2>{{ $g }}</h2><div class="gallery">{{ range $items }}<figure>{{ partial "img.html" (dict "src" (printf "images/terrain/%s" .f) "w" 460 "alt" .t) }}<figcaption>{{ .t }}</figcaption></figure>{{ end }}</div>{{ end }}
 {{ end }}</div>
 {{ end }}
