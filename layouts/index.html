@@ -1,11 +1,27 @@
 {{ define "main" }}
-<section class="hero">
-<h1>Systèmes, réseaux et automatisation : tutoriels et retours d’expérience</h1>
-{{ .Content }}
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-text">
+<p class="pill">Systèmes · Réseaux · Automatisation</p>
+<h1>Systèmes, réseaux et automatisation : <span class="hl">tutoriels et retours d’expérience</span></h1>
+<div class="lead">{{ .Content }}</div>
 <p class="actions"><a class="btn" href="{{ "tutoriels/" | relURL }}">Lire les tutoriels</a> <a class="btn btn-2" href="{{ "projets/" | relURL }}">Voir mes projets</a></p>
-</section>
-<section><h2>Derniers tutoriels</h2><div class="grid">{{ range first 3 (where site.RegularPages "Section" "tutoriels") }}{{ partial "card.html" . }}{{ end }}</div></section>
-<section><h2>Projets choisis</h2><div class="grid">{{ range first 3 (where site.RegularPages "Section" "projets") }}{{ partial "card.html" . }}{{ end }}</div></section>
-<section><h2>Compétences</h2><p>Systèmes Windows et Linux, virtualisation, réseau, sécurité, sauvegarde, automatisation et IA. <a href="{{ "competences/" | relURL }}">Voir le détail</a>.</p></section>
-<section><h2>À propos</h2><p>Je travaille dans l’informatique depuis 15 ans, de la réparation de matériel à l’administration de systèmes et de réseaux. <a href="{{ "a-propos/" | relURL }}">En savoir plus</a>.</p></section>
+<ul class="chips">{{ range slice "Windows Server" "Hyper-V" "Active Directory" "VLAN" "Pare-feu" "Sauvegarde" "Docker" "n8n" "IA" }}<li>{{ . }}</li>{{ end }}</ul>
+</div>
+<div class="hero-photo">{{ partial "img.html" (dict "src" "images/terrain/infra-reseau-configuration-baie-reseau.jpg" "w" 560 "alt" "Tareck Mourad devant une baie réseau" "eager" true) }}<p class="badge"><b>15 ans</b> d’expérience en informatique</p></div>
+</div></section>
+
+<section class="wrap block"><p class="eyebrow">Domaines</p><h2>Ce que je pratique</h2>
+<div class="domains">
+{{ range hugo.Data.domaines }}<a class="domain" href="{{ .lien | relURL }}">{{ partial "img.html" (dict "src" .image "w" 460 "alt" "") }}<span class="domain-txt"><b>{{ .titre }}</b><small>{{ .texte }}</small></span></a>{{ end }}
+</div></section>
+
+<section class="terrain-band"><div class="wrap block"><p class="eyebrow">Sur le terrain</p><h2>Atelier, salles serveurs et baies réseau</h2>
+<div class="mosaic">{{ range first 6 hugo.Data.terrain }}<figure>{{ partial "img.html" (dict "src" (printf "images/terrain/%s" .f) "w" 420 "alt" .t) }}<figcaption>{{ .t }}</figcaption></figure>{{ end }}</div>
+<p><a class="btn btn-2" href="{{ "projets/terrain/" | relURL }}">Voir toutes les photos</a></p></div></section>
+
+<section class="wrap block"><p class="eyebrow">Tutoriels</p><h2>Derniers tutoriels</h2><div class="grid">{{ range first 3 (where site.RegularPages "Section" "tutoriels") }}{{ partial "card.html" . }}{{ end }}</div></section>
+<section class="wrap block"><p class="eyebrow">Projets et labs</p><h2>Projets choisis</h2><div class="grid">{{ range first 3 (where (where site.RegularPages "Section" "projets") "Params.image" "!=" nil) }}{{ partial "card.html" . }}{{ end }}</div></section>
+
+<section class="wrap block about-strip"><div>{{ partial "img.html" (dict "src" "images/terrain/infra-deploiement-masse-postes-travail.jpg" "w" 360 "alt" "Tareck Mourad à son poste de travail") }}</div>
+<div><p class="eyebrow">À propos</p><h2>Tareck Mourad</h2><p>Je travaille dans l’informatique depuis 15 ans, de la réparation de matériel à l’administration de systèmes et de réseaux.</p><p><a class="btn btn-2" href="{{ "a-propos/" | relURL }}">En savoir plus</a></p></div></section>
 {{ end }}

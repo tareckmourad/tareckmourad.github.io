@@ -1,4 +1,5 @@
 ---
+image: images/illustrations/infra-serveurs-cloud.jpg
 title: "Droits NTFS et groupes Active Directory : gérer l’héritage des sous-dossiers"
 description: "Méthode pour gérer les accès d’un serveur de fichiers Windows : groupes Active Directory, partage SMB simple, droits NTFS, héritage et audit avec icacls et Get-Acl."
 date: 2026-06-17

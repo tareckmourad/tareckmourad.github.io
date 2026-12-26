@@ -1,4 +1,5 @@
 ---
+image: images/terrain/infra-deploiement-masse-postes-travail.jpg
 title: "À propos de Tareck Mourad"
 description: "Tareck Mourad, 15 ans d’expérience en informatique, de la réparation de matériel à l’administration de systèmes et de réseaux."
 ---

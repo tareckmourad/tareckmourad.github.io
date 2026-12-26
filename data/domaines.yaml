@@ -1,0 +1,4 @@
+- {titre: "Infrastructure et réseau", texte: "VLAN, pare-feu, baies et câblage", image: "images/illustrations/infra-routeurs-switchs.jpg", lien: "competences/#réseau-et-sécurité"}
+- {titre: "Systèmes et virtualisation", texte: "Windows Server, Active Directory, Hyper-V", image: "images/terrain/infra-serveur-rack-dual-xeon.jpg", lien: "competences/#systèmes-windows-et-active-directory"}
+- {titre: "Automatisation et IA", texte: "n8n, Docker, agents IA", image: "images/illustrations/ia-intelligence-artificielle.jpg", lien: "competences/#automatisation-et-ia"}
+- {titre: "Matériel et microsoudure", texte: "Diagnostic, réparation, électronique", image: "images/terrain/microsoudure-technicien-microscope-trinoculaire.jpg", lien: "projets/terrain/"}

@@ -1,3 +1,6 @@
-<article class="card"><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-<p>{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}</p>
-{{ if eq .Section "tutoriels" }}<p class="meta">{{ .Date.Format "02/01/2006" }}{{ with .Params.categories }} · {{ delimit . ", " }}{{ end }}</p>{{ end }}</article>
+<a class="card" href="{{ .RelPermalink }}">
+{{ with .Params.image }}<div class="card-img">{{ partial "img.html" (dict "src" . "w" 520 "alt" "") }}</div>{{ end }}
+<div class="card-body">{{ with .Params.categories }}<p class="kicker">{{ delimit . " · " }}</p>{{ end }}
+<h3>{{ .Title }}</h3>
+<p>{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</p>
+<span class="more">Lire →</span></div></a>

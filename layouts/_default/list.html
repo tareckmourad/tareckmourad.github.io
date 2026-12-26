@@ -1,6 +1,5 @@
 {{ define "main" }}
-<h1>{{ .Title }}</h1>
-{{ .Content }}
-{{ if eq .Section "tutoriels" }}<p class="cats">Catégories : {{ range site.Taxonomies.categories }}<a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> {{ end }}</p>{{ end }}
-<div class="grid">{{ range .Pages }}{{ partial "card.html" . }}{{ end }}</div>
+<section class="page-head"><div class="wrap"><p class="eyebrow">{{ if eq .Section "tutoriels" }}Tutoriels{{ else if eq .Section "projets" }}Projets et labs{{ else }}Tareck Mourad{{ end }}</p><h1>{{ .Title }}</h1><div class="lead">{{ .Content }}</div>
+{{ if eq .Section "tutoriels" }}<p class="cats">{{ range site.Taxonomies.categories }}<a class="chip" href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>{{ end }}</p>{{ end }}</div></section>
+<div class="wrap block"><div class="grid">{{ range .Pages }}{{ partial "card.html" . }}{{ end }}</div></div>
 {{ end }}
